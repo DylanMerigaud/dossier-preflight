@@ -85,11 +85,10 @@ it should not. Nothing was recalibrated silently.
   0.380% on. No grey zone, a step. For that field 0.35% is a 9 x 8 px speck at 200 dpi,
   a piece of dust on the glass; a pen stroke barely spilling out of the neighbouring
   field already adds 0.61%.
-  THE SENSOR AND THE THRESHOLD WERE NOT CHANGED, and that is the right call as long as
-  the measurement is a probe: one field, two cells, three parasite shapes. It shows a
-  choice was settled on biased ground, it is not enough to fix a threshold. Changing it
-  requires replaying this grid with parasitic ink as a FIFTH FACTOR, and that is the
-  first measurement job still open.
+  THE PROBE ALONE CHANGED NEITHER THE SENSOR NOR THE THRESHOLD: one field, two cells,
+  three parasite shapes. It shows a choice was settled on biased ground, it is not
+  enough to fix a threshold. The grid has since been replayed with parasitic ink as a
+  FIFTH FACTOR, the section of that name above.
 - Precision depends on prevalence. The curves give it at 10% faulty dossiers, an ASSUMED value and not a measured one.
 
 ## Foreign ink laid ON the field a check must catch
